@@ -71,7 +71,7 @@ class Program
     static void ViewSavedActivities(string filePath)
     {
         Console.Clear();
-        Console.WriteLine("=============== Saved Mindfulness Activity Log ===============\n");
+        Console.WriteLine("=================== Saved Mindfulness Activity Log ===================\n");
 
         if (!File.Exists(filePath))
         {
