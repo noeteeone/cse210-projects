@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 public class ListingActivity : Activity
 {
-    private List<string> _prompts;
+    public List<string> _prompts;
 
     public ListingActivity() : base(
         "Listing Activity",
@@ -35,13 +35,13 @@ public class ListingActivity : Activity
         DisplayEndingMessage();
     }
 
-    private string GetRandomPrompt()
+    public string GetRandomPrompt()
     {
         Random random = new Random();
         return _prompts[random.Next(_prompts.Count)];
     }
 
-    private List<string> GetListFromUser()
+    public List<string> GetListFromUser()
     {
         List<string> items = new List<string>();
         DateTime endTime = DateTime.Now.AddSeconds(_duration);

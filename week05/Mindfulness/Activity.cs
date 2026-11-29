@@ -47,7 +47,7 @@ public class Activity
         ShowSpinner(4);
     }
 
-    private void SaveLogEntry()
+    public void SaveLogEntry()
     {
         bool fileExists = File.Exists(LogFilePath) && new FileInfo(LogFilePath).Length > 0;
 

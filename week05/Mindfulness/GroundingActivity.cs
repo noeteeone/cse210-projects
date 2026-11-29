@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 public class GroundingActivity : Activity
 {
-    private List<(int Count, string Sense, string Instruction)> _steps;
+    public List<(int Count, string Sense, string Instruction)> _steps;
 
     public GroundingActivity() : base(
         "5-4-3-2-1 Grounding Activity",

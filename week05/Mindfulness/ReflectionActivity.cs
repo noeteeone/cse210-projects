@@ -3,8 +3,8 @@ using System.Collections.Generic;
 
 public class ReflectionActivity : Activity
 {
-    private List<string> _prompts;
-    private List<string> _questions;
+    public List<string> _prompts;
+    public List<string> _questions;
 
     public ReflectionActivity() : base(
         "Reflection Activity",
@@ -58,13 +58,13 @@ public class ReflectionActivity : Activity
         DisplayEndingMessage();
     }
 
-    private string GetRandomPrompt()
+    public string GetRandomPrompt()
     {
         Random random = new Random();
         return _prompts[random.Next(_prompts.Count)];
     }
 
-    private string GetRandomQuestion()
+    public string GetRandomQuestion()
     {
         Random random = new Random();
         return _questions[random.Next(_questions.Count)];
