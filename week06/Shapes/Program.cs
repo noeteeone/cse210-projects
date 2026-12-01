@@ -7,7 +7,7 @@ namespace Shapes
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello World! This is the Shapes Project.");
+            //Console.WriteLine("Hello World! This is the Shapes Project.");
     
             // --- Step 1: Testing individual classes ---
             Console.WriteLine("--- Testing Individual Shapes ---");
