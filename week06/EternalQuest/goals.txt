@@ -1,0 +1,5 @@
+0
+ChecklistGoal:visit,visit my brother twice,50,0,2,100
+WeeklyStreakGoal:prayer,pray everyday of the week,75,0,0
+SimpleGoal:go to church,go to church every sunday,100,False
+EternalGoal:travel,travel to Rufaro Conference centre,150
